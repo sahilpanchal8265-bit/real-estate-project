@@ -1,0 +1,604 @@
+﻿/* =========================================
+           GLOBAL
+        ========================================= */
+
+        body {
+            margin: 0;
+            background: linear-gradient(135deg,#f3f8f7 0%,#fff 52%,#fff8ed 100%);
+            color: #193247;
+            font-family:
+                "Inter",
+                "Segoe UI",
+                Arial,
+                sans-serif;
+        }
+
+
+        /* =========================================
+           MAIN SECTION
+        ========================================= */
+
+        .confirmation-section {
+            min-height: 100vh;
+            padding: 140px 15px 80px;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(120deg,rgba(243,248,247,.82),rgba(255,255,255,.78)),url("<?php echo !empty($property['image']) ? 'dashboard/' . ltrim($property['image'], '/') : 'assets/images/hero_bg_3.jpg'; ?>") center / cover fixed;
+        }
+
+
+        /* =========================================
+           BACKGROUND DECORATION
+        ========================================= */
+
+        .bg-circle {
+            position: absolute;
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .circle-one {
+            width: 420px;
+            height: 420px;
+            background: rgba(37, 99, 235, 0.06);
+            top: 60px;
+            left: -180px;
+        }
+
+        .circle-two {
+            width: 350px;
+            height: 350px;
+            background: rgba(16, 185, 129, 0.06);
+            right: -150px;
+            bottom: 80px;
+        }
+
+
+        /* =========================================
+           MAIN CARD
+        ========================================= */
+
+        .confirmation-card {
+            max-width: 900px;
+            margin: auto;
+            background: #ffffff;
+            border-radius: 24px;
+            border: 1px solid #e6ebf2;
+            box-shadow:
+                0 25px 70px rgba(15, 23, 42, 0.10);
+            overflow: hidden;
+            position: relative;
+            z-index: 2;
+        }
+
+
+        /* =========================================
+           SUCCESS HEADER
+        ========================================= */
+
+        .success-header {
+            padding: 45px 30px 35px;
+            text-align: center;
+            background:
+                linear-gradient(
+                    180deg,
+                    #eaf9f2 0%,
+                    rgba(255,255,255,.92) 100%
+                );
+            border-bottom: 1px solid #edf1f5;
+        }
+
+
+        .success-icon {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            margin: 0 auto 22px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background: #dcfce7;
+            color: #16a34a;
+
+            font-size: 45px;
+
+            box-shadow:
+                0 12px 30px rgba(22, 163, 74, 0.16);
+        }
+
+
+        .success-label {
+            display: inline-block;
+            padding: 7px 15px;
+            border-radius: 30px;
+
+            background: #dcfce7;
+            color: #15803d;
+
+            font-size: 12px;
+            font-weight: 800;
+
+            text-transform: uppercase;
+            letter-spacing: 0.7px;
+
+            margin-bottom: 13px;
+        }
+
+
+        .success-header h1 {
+            margin: 0;
+            font-size: 34px;
+            font-weight: 800;
+            color: #172033;
+        }
+
+
+        .success-header p {
+            max-width: 650px;
+            margin: 12px auto 0;
+
+            color: #6b7280;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+
+        /* =========================================
+           CONTENT
+        ========================================= */
+
+        .confirmation-body {
+            padding: 35px;
+        }
+
+
+        /* =========================================
+           BOOKING ID
+        ========================================= */
+
+        .booking-id-box {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            padding: 18px 20px;
+
+            background: linear-gradient(135deg,#f3fbfa,#fffaf1);
+            border: 1px solid #e5e7eb;
+            border-radius: 15px;
+
+            margin-bottom: 30px;
+        }
+
+
+        .booking-id-label {
+            color: #6b7280;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+
+        .booking-id {
+            color: #2563eb;
+            font-size: 19px;
+            font-weight: 800;
+        }
+
+
+        /* =========================================
+           PROPERTY
+        ========================================= */
+
+        .property-box {
+            display: flex;
+            align-items: center;
+
+            padding: 20px;
+
+            border: 1px solid #e5e7eb;
+            border-radius: 17px;
+
+            margin-bottom: 30px;
+
+            background: rgba(255,255,255,.9);
+        }
+
+
+        .property-icon {
+            width: 58px;
+            height: 58px;
+
+            border-radius: 14px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background: #eff6ff;
+            color: #2563eb;
+
+            font-size: 27px;
+
+            margin-right: 16px;
+            flex-shrink: 0;
+        }
+
+
+        .property-label {
+            color: #6b7280;
+            font-size: 12px;
+            margin-bottom: 4px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+
+        .property-name {
+            margin: 0;
+
+            font-size: 19px;
+            font-weight: 800;
+            color: #172033;
+        }
+
+
+        .property-number {
+            margin-top: 5px;
+
+            color: #9ca3af;
+            font-size: 13px;
+        }
+
+
+        /* =========================================
+           SECTION TITLE
+        ========================================= */
+
+        .section-title {
+            display: flex;
+            align-items: center;
+
+            margin-bottom: 16px;
+
+            font-size: 17px;
+            font-weight: 800;
+            color: #172033;
+        }
+
+
+        .section-title i {
+            color: #2563eb;
+            margin-right: 9px;
+        }
+
+
+        /* =========================================
+           INFORMATION GRID
+        ========================================= */
+
+        .info-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 15px;
+
+            margin-bottom: 30px;
+        }
+
+
+        .info-card {
+            padding: 20px;
+
+            border-radius: 15px;
+
+            background: #f8fafc;
+            border: 1px solid #e5e7eb;
+        }
+
+
+        .info-icon {
+            width: 42px;
+            height: 42px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 11px;
+
+            background: #eff6ff;
+            color: #2563eb;
+
+            margin-bottom: 13px;
+
+            font-size: 18px;
+        }
+
+
+        .info-label {
+            color: #6b7280;
+            font-size: 12px;
+            font-weight: 600;
+
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+
+            margin-bottom: 5px;
+        }
+
+
+        .info-value {
+            font-size: 16px;
+            font-weight: 800;
+            color: #172033;
+        }
+
+
+        /* =========================================
+           VISITOR
+        ========================================= */
+
+        .visitor-box {
+            padding: 20px;
+
+            border: 1px solid #e5e7eb;
+            border-radius: 16px;
+
+            margin-bottom: 30px;
+        }
+
+
+        .visitor-row {
+            display: flex;
+            align-items: center;
+        }
+
+
+        .visitor-avatar {
+            width: 52px;
+            height: 52px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 50%;
+
+            background: #dbeafe;
+            color: #2563eb;
+
+            font-size: 22px;
+
+            margin-right: 14px;
+        }
+
+
+        .visitor-name {
+            font-weight: 800;
+            font-size: 16px;
+        }
+
+
+        .visitor-email {
+            color: #6b7280;
+            font-size: 14px;
+
+            margin-top: 3px;
+        }
+
+
+        /* =========================================
+           STATUS
+        ========================================= */
+
+        .status-box {
+            padding: 18px 20px;
+
+            background: #fffbeb;
+            border: 1px solid #fde68a;
+
+            border-radius: 15px;
+
+            display: flex;
+            align-items: flex-start;
+
+            margin-bottom: 30px;
+        }
+
+
+        .status-icon {
+            color: #d97706;
+            font-size: 21px;
+
+            margin-right: 12px;
+        }
+
+
+        .status-title {
+            font-weight: 800;
+            color: #92400e;
+            margin-bottom: 3px;
+        }
+
+
+        .status-text {
+            color: #a16207;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+
+        /* =========================================
+           BUTTONS
+        ========================================= */
+
+        .action-buttons {
+            display: flex;
+            gap: 12px;
+        }
+
+
+        .btn-primary-custom {
+            flex: 1;
+
+            padding: 14px 20px;
+
+            border-radius: 12px;
+
+            background: #2563eb;
+            border: 1px solid #2563eb;
+
+            color: #ffffff;
+
+            font-size: 15px;
+            font-weight: 700;
+
+            text-decoration: none;
+
+            text-align: center;
+
+            transition: 0.25s;
+        }
+
+
+        .btn-primary-custom:hover {
+            background: #1d4ed8;
+            border-color: #1d4ed8;
+            color: #ffffff;
+
+            transform: translateY(-1px);
+        }
+
+
+        .btn-secondary-custom {
+            flex: 1;
+
+            padding: 14px 20px;
+
+            border-radius: 12px;
+
+            background: #ffffff;
+            border: 1px solid #d1d5db;
+
+            color: #374151;
+
+            font-size: 15px;
+            font-weight: 700;
+
+            text-decoration: none;
+
+            text-align: center;
+
+            transition: 0.25s;
+        }
+
+
+        .btn-secondary-custom:hover {
+            background: #f8fafc;
+            color: #111827;
+        }
+
+
+        /* =========================================
+           FOOTER NOTE
+        ========================================= */
+
+        .secure-note {
+            text-align: center;
+
+            margin-top: 22px;
+
+            color: #9ca3af;
+            font-size: 12px;
+        }
+
+
+        .secure-note i {
+            color: #16a34a;
+        }
+
+        .confirmation-card { border-color:#dfebe9; box-shadow:0 24px 60px rgba(16,42,67,.12); }
+        .success-icon { background:linear-gradient(135deg,#dff8e9,#c8f2dc); color:#159957; box-shadow:0 14px 30px rgba(21,153,87,.16); }
+        .success-label { background:#ddf7e8; color:#16834b; }
+        .success-header h1,.section-title,.property-name { color:#102a43; }
+        .booking-id { color:#b06f2b; }
+        .property-icon,.info-icon { background:linear-gradient(135deg,#e7f8f5,#fff1d6); color:#238b8d; }
+        .info-card,.visitor-box { background:linear-gradient(135deg,#f3fbfa,#fffaf1); border-color:#e1ebe9; }
+        .status-box { background:#fff8e9; border-color:#f1d28c; }
+        .status-title { color:#8d6325; }.status-text { color:#a4772d; }.status-icon { color:#c1843d; }
+        .btn-primary-custom { background:linear-gradient(135deg,#102a43,#207a83); border-color:transparent; box-shadow:0 10px 20px rgba(16,42,67,.16); }.btn-primary-custom:hover { background:linear-gradient(135deg,#174a63,#238b8d); border-color:transparent; }
+        .btn-secondary-custom { border-color:#d7e5e2; color:#426071; }.btn-secondary-custom:hover { background:#eef8f6; color:#174a63; }
+        .secure-note i { color:#238b8d; }
+        .confirmation-section::after { content:""; position:absolute; right:7%; top:190px; width:180px; height:180px; border:1px solid rgba(193,132,61,.25); border-radius:50%; box-shadow:0 0 0 18px rgba(193,132,61,.06); pointer-events:none; }
+
+
+        /* =========================================
+           RESPONSIVE
+        ========================================= */
+
+        @media (max-width: 767px) {
+
+            .confirmation-section {
+                padding: 110px 12px 50px;
+            }
+
+
+            .success-header {
+                padding: 35px 20px 28px;
+            }
+
+
+            .success-header h1 {
+                font-size: 27px;
+            }
+
+
+            .confirmation-body {
+                padding: 22px;
+            }
+
+
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+
+
+            .booking-id-box {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 5px;
+            }
+
+
+            .action-buttons {
+                flex-direction: column;
+            }
+
+        }
+
+
+        @media (max-width: 480px) {
+
+            .property-box {
+                align-items: flex-start;
+            }
+
+
+            .property-icon {
+                width: 50px;
+                height: 50px;
+                font-size: 22px;
+            }
+
+
+            .property-name {
+                font-size: 17px;
+            }
+
+        }
+
+    

@@ -1,0 +1,15 @@
+/* Shared property page refinements. */
+.property-page-shell {
+  min-height: 100vh;
+}
+
+.property-page-shell button,
+.property-page-shell input,
+.property-page-shell select,
+.property-page-shell textarea {
+  font: inherit;
+}
+
+.property-page-shell img {
+  max-width: 100%;
+}
